@@ -1,0 +1,19 @@
+Google: https://github.com/google
+苹果: https://github.com/apple
+Facebook: https://github.com/facebook
+Twitter：https://github.com/twitter
+微软：https://github.com/microsoft
+Square：https://github.com/square
+阿里：https://github.com/alibaba
+
+
+Linux：https://github.com/torvalds/linux
+Rails：https://github.com/rails/rails
+Nodejs：https://github.com/nodejs/node
+Swift：https://github.com/apple/swift
+CoffeeScript：https://github.com/jashkenas/coffeescript
+Ruby：https://github.com/ruby/ruby
+
+Linux 发明者 Linus Torvalds：https://github.com/torvalds
+Rails 创始人 DHH：https://github.com/dhh
+被称为「Android之神」的 JakeWharton：https://github.com/JakeWharton ， （ ButterKnife、OkHttp、 Retrofit、 Picasso、ViewPagerIndicator）
